@@ -1,0 +1,55 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:gravity="center"
+android:padding="16dp"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<TextView android:text="JOKENPO PREMIUM"
+android:textSize="26sp"
+android:textStyle="bold"
+android:layout_marginBottom="16dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+<TextView android:id="@+id/placar"
+android:text="PC -- x -- YOU"
+android:textSize="20sp"
+android:layout_marginBottom="10dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+<TextView android:id="@+id/resultado"
+android:textSize="18sp"
+android:layout_marginBottom="20dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+<LinearLayout android:orientation="horizontal"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content">
+
+<Button android:id="@+id/pedra" android:text="Pedra"
+android:layout_margin="8dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+<Button android:id="@+id/papel" android:text="Papel"
+android:layout_margin="8dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+<Button android:id="@+id/tesoura" android:text="Tesoura"
+android:layout_margin="8dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+</LinearLayout>
+
+<Button android:text="Reiniciar"
+android:onClick="reset"
+android:layout_marginTop="20dp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+
+</LinearLayout>
